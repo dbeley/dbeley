@@ -4,15 +4,15 @@
 
 ### My most listened-to albums on [last.fm](https://www.last.fm/user/d_beley) over the past week
 
-[<img src='https://lastfm-img.freetls.fastly.net/i/u/300x300/d60a52a2d3e8eec7d9df29dc18d16ec2.png' width='16%' alt='Slayyyter - WOR$T GIRL IN AMERICA'>](https://www.last.fm/music/slayyyter/wor%2524t%2bgirl%2bin%2bamerica)&nbsp;
 [<img src='https://lastfm-img.freetls.fastly.net/i/u/300x300/136503939750bd2fa7855a2cf38e926e.jpg' width='16%' alt='Charles Lloyd - The Water Is Wide'>](https://www.last.fm/music/charles%2blloyd/the%2bwater%2bis%2bwide)&nbsp;
+[<img src='https://lastfm-img.freetls.fastly.net/i/u/300x300/94b0f1f7f4cbc4ef1f759d7f7c390004.jpg' width='16%' alt='Bettie Serveert - Palomine'>](https://www.last.fm/music/bettie%2bserveert/palomine)&nbsp;
+[<img src='https://lastfm-img.freetls.fastly.net/i/u/300x300/78265e82dc3949a579993131fad24349.png' width='16%' alt='Ghost Brigade - Isolation Songs'>](https://www.last.fm/music/ghost%2bbrigade/isolation%2bsongs)&nbsp;
+[<img src='https://lastfm-img.freetls.fastly.net/i/u/300x300/6b0c261f916eb8d5f1069487af75240d.jpg' width='16%' alt='Matthew Whitaker - Now Hear This'>](https://www.last.fm/music/matthew%2bwhitaker/now%2bhear%2bthis)&nbsp;
 [<img src='https://lastfm-img.freetls.fastly.net/i/u/300x300/3d2bd962aa49c7dcde40b2cee0475c48.jpg' width='16%' alt='Thelonious Monk - Solo Monk'>](https://www.last.fm/music/thelonious%2bmonk/solo%2bmonk)&nbsp;
-[<img src='https://lastfm-img.freetls.fastly.net/i/u/300x300/c307fa6139c74e60ce944a83b0ac01cc.jpg' width='16%' alt='Aaron Goldberg - The Now'>](https://www.last.fm/music/aaron%2bgoldberg/the%2bnow)&nbsp;
-[<img src='https://lastfm-img.freetls.fastly.net/i/u/300x300/994f7f2d83729fb6c2fdf031ac9ec751.jpg' width='16%' alt='Aphex Twin - Selected Ambient Works, Volume II'>](https://www.last.fm/music/aphex%2btwin/selected%2bambient%2bworks%252c%2bvolume%2bii)&nbsp;
 <br>
+[<img src='https://lastfm-img.freetls.fastly.net/i/u/300x300/c307fa6139c74e60ce944a83b0ac01cc.jpg' width='16%' alt='Aaron Goldberg - The Now'>](https://www.last.fm/music/aaron%2bgoldberg/the%2bnow)&nbsp;
 [<img src='https://lastfm-img.freetls.fastly.net/i/u/300x300/242e33871d764ee8002c0666dd2674cc.jpg' width='16%' alt='Bill Evans Trio - Portrait in Jazz'>](https://www.last.fm/music/bill%2bevans%2btrio/portrait%2bin%2bjazz)&nbsp;
 [<img src='https://lastfm-img.freetls.fastly.net/i/u/300x300/bb551652d7ad439c9bfa1efc74460f08.jpg' width='16%' alt='Dave Mckenna - Dancing in the Dark and Other Music of Arthur Schwartz'>](https://www.last.fm/music/dave%2bmckenna/dancing%2bin%2bthe%2bdark%2band%2bother%2bmusic%2bof%2barthur%2bschwartz)&nbsp;
+[<img src='https://lastfm-img.freetls.fastly.net/i/u/300x300/3c87c8e5e7d9433292b3df38ddb3abd2.png' width='16%' alt='Ghost Brigade - Until Fear No Longer Defines Us'>](https://www.last.fm/music/ghost%2bbrigade/until%2bfear%2bno%2blonger%2bdefines%2bus)&nbsp;
 [<img src='https://lastfm-img.freetls.fastly.net/i/u/300x300/5e08a87a091d9db75ce1bf39ee14ca53.png' width='16%' alt='Cindy Lee - Diamond Jubilee'>](https://www.last.fm/music/cindy%2blee/diamond%2bjubilee)&nbsp;
-[<img src='https://lastfm-img.freetls.fastly.net/i/u/300x300/ed63102857ce4c2caf205ff63cab5a5e.jpg' width='16%' alt='Samara Joy - Linger Awhile'>](https://www.last.fm/music/samara%2bjoy/linger%2bawhile)&nbsp;
-[<img src='https://lastfm-img.freetls.fastly.net/i/u/300x300/1062433151b54c8b93861c2eeaebfdc0.jpg' width='16%' alt='Matthew Halsall - Colour Yes'>](https://www.last.fm/music/matthew%2bhalsall/colour%2byes)&nbsp;
 <br>
